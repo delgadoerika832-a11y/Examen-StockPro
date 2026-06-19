@@ -20,3 +20,4 @@ fun PantallaReporte(navController: NavController, viewModel: StockViewModel) {
     }
 }
 
+
