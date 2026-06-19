@@ -36,3 +36,4 @@ fun PantallaIngreso(navController: NavController, viewModel: StockViewModel) {
     }
 }
 
+
