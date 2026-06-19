@@ -1,4 +1,4 @@
-package com.example.myapplication
+package com.example.stockpro
 
 // REQUERIMIENTO: Uso de object para Singleton
 object Configuracion {

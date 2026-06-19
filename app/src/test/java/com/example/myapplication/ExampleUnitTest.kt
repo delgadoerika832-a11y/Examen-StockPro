@@ -1,5 +1,7 @@
 package com.example.myapplication
 
+import com.example.stockpro.Configuracion
+import com.example.stockpro.Estudiante
 import org.junit.Test
 
 class ExampleUnitTest {

@@ -1,4 +1,4 @@
-package com.example.myapplication
+package com.example.stockpro
 
 // REQUERIMIENTO: Data Class con campo observaciones anulable (String?)
 data class Estudiante(
