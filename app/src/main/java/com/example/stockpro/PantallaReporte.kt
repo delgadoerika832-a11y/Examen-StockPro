@@ -19,3 +19,4 @@ fun PantallaReporte(navController: NavController, viewModel: StockViewModel) {
         Button(onClick = { navController.popBackStack() }) { Text("Volver al Catálogo") }
     }
 }
+
